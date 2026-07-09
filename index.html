@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioLoom - AI Instagram Bio Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>BioLoom</h1>
+        <p class="subtitle">Generate unique Instagram bios in seconds.</p>
+
+        <div class="card">
+
+            <label>Name (Optional)</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Profession / Niche</label>
+            <input type="text" id="profession" placeholder="e.g. Photographer">
+
+            <label>Interests</label>
+            <input type="text" id="interests" placeholder="Travel, Fitness, Coding">
+
+            <label>Keywords</label>
+            <input type="text" id="keywords" placeholder="Creative, Dreamer">
+
+            <label>Style</label>
+            <select id="style">
+                <option>Professional</option>
+                <option>Aesthetic</option>
+                <option>Minimal</option>
+                <option>Luxury</option>
+                <option>Funny</option>
+                <option>Creator</option>
+                <option>Gamer</option>
+                <option>Anime</option>
+                <option>Dark</option>
+            </select>
+
+           
+
+            <div class="checkbox">
+                <input type="checkbox" id="emoji" checked>
+                <label for="emoji">Include Emojis</label>
+            </div>
+
+            <button id="generateBtn">
+                Generate Bios
+            </button>
+
+        </div>
+
+        <div id="results" class="results"></div>
+
+    </div>
+
+   <script src="config.js"></script>
+<script src="prompts/systemPrompt.js"></script>
+<script src="fontConverter.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
